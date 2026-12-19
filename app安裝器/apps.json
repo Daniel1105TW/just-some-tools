@@ -1,0 +1,75 @@
+{
+  "瀏覽器": [
+    {
+      "name": "Google Chrome",
+      "id": "Google.Chrome",
+      "desc": "Google 網頁瀏覽器"
+    },
+    {
+      "name": "Mozilla Firefox",
+      "id": "Mozilla.Firefox",
+      "desc": "開源網頁瀏覽器"
+    },
+    {
+      "name": "Brave",
+      "id": "Brave.Brave",
+      "desc": "注重隱私的瀏覽器"
+    }
+  ],
+  "開發工具": [
+    {
+      "name": "Visual Studio Code",
+      "id": "Microsoft.VisualStudioCode",
+      "desc": "輕量級程式碼編輯器"
+    },
+    {
+      "name": "Git",
+      "id": "Git.Git",
+      "desc": "分散式版本控制系統"
+    },
+    {
+      "name": "Python 3.12",
+      "id": "Python.Python.3.12",
+      "desc": "Python 直譯器環境"
+    },
+    {
+      "name": "Node.js (LTS)",
+      "id": "OpenJS.NodeJS.LTS",
+      "desc": "JavaScript 執行環境"
+    }
+  ],
+  "通訊與文書": [
+    {
+      "name": "LINE",
+      "id": "LINE.LINE",
+      "desc": "即時通訊軟體"
+    },
+    {
+      "name": "Discord",
+      "id": "Discord.Discord",
+      "desc": "語音與社群聊天工具"
+    },
+    {
+      "name": "Notepad++",
+      "id": "Notepad++.Notepad++",
+      "desc": "進階文字編輯器"
+    }
+  ],
+  "系統與影音": [
+    {
+      "name": "7-Zip",
+      "id": "7zip.7zip",
+      "desc": "開源壓縮與解壓縮工具"
+    },
+    {
+      "name": "VLC Media Player",
+      "id": "VideoLAN.VLC",
+      "desc": "萬用影音播放器"
+    },
+    {
+      "name": "Everything",
+      "id": "voidtools.Everything",
+      "desc": "極速本地檔案搜尋工具"
+    }
+  ]
+}
